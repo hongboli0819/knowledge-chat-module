@@ -1,0 +1,93 @@
+/* CSS 变量定义 - 支持主题定制 */
+:root {
+  /* 主色调 */
+  --kb-primary-color: #1890ff;
+  --kb-primary-hover: #40a9ff;
+  --kb-primary-active: #096dd9;
+  
+  /* 布局尺寸 */
+  --kb-sidebar-width: 280px;
+  --kb-sidebar-collapsed-width: 60px;
+  
+  /* 边框颜色 */
+  --kb-border-color: #e0e0e0;
+  --kb-border-color-light: #f0f0f0;
+  
+  /* 文字颜色 */
+  --kb-text-primary: #333333;
+  --kb-text-secondary: #666666;
+  --kb-text-placeholder: #999999;
+  --kb-text-disabled: #cccccc;
+  
+  /* 背景颜色 */
+  --kb-bg-primary: #ffffff;
+  --kb-bg-secondary: #f5f5f5;
+  --kb-bg-hover: #fafafa;
+  --kb-bg-active: #e6f7ff;
+  
+  /* 侧边栏 */
+  --kb-sidebar-bg: #f5f5f5;
+  --kb-sidebar-item-hover: #e8e8e8;
+  --kb-sidebar-item-active: #e6f7ff;
+  
+  /* 消息气泡 */
+  --kb-message-user-bg: #1890ff;
+  --kb-message-user-text: #ffffff;
+  --kb-message-assistant-bg: #f0f0f0;
+  --kb-message-assistant-text: #333333;
+  
+  /* 阴影 */
+  --kb-shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --kb-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.12);
+  --kb-shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+  
+  /* 间距 */
+  --kb-spacing-xs: 4px;
+  --kb-spacing-sm: 8px;
+  --kb-spacing-md: 12px;
+  --kb-spacing-lg: 16px;
+  --kb-spacing-xl: 24px;
+  
+  /* 圆角 */
+  --kb-radius-sm: 4px;
+  --kb-radius-md: 8px;
+  --kb-radius-lg: 12px;
+  
+  /* 过渡动画 */
+  --kb-transition-fast: 0.15s ease;
+  --kb-transition-normal: 0.3s ease;
+  --kb-transition-slow: 0.5s ease;
+}
+
+/* 暗色主题 */
+[data-theme="dark"] {
+  --kb-primary-color: #177ddc;
+  --kb-primary-hover: #3c9ae8;
+  --kb-primary-active: #0c5c9c;
+  
+  --kb-border-color: #404040;
+  --kb-border-color-light: #303030;
+  
+  --kb-text-primary: #ffffff;
+  --kb-text-secondary: #aaaaaa;
+  --kb-text-placeholder: #666666;
+  --kb-text-disabled: #444444;
+  
+  --kb-bg-primary: #1a1a1a;
+  --kb-bg-secondary: #242424;
+  --kb-bg-hover: #2a2a2a;
+  --kb-bg-active: #0c3c5c;
+  
+  --kb-sidebar-bg: #1f1f1f;
+  --kb-sidebar-item-hover: #2a2a2a;
+  --kb-sidebar-item-active: #0c3c5c;
+  
+  --kb-message-user-bg: #177ddc;
+  --kb-message-assistant-bg: #2a2a2a;
+  --kb-message-assistant-text: #ffffff;
+  
+  --kb-shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+  --kb-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4);
+  --kb-shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+

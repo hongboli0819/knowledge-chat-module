@@ -1,0 +1,72 @@
+.inputBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-sm);
+}
+
+.inputWrapper {
+  display: flex;
+  gap: var(--kb-spacing-sm);
+  align-items: flex-end;
+}
+
+.textarea {
+  flex: 1;
+  min-height: 44px;
+  max-height: 200px;
+  padding: var(--kb-spacing-md);
+  border: 1px solid var(--kb-border-color);
+  border-radius: var(--kb-radius-md);
+  font-size: 14px;
+  font-family: inherit;
+  resize: none;
+  background: var(--kb-bg-primary);
+  color: var(--kb-text-primary);
+  transition: border-color var(--kb-transition-fast);
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--kb-primary-color);
+}
+
+.textarea::placeholder {
+  color: var(--kb-text-placeholder);
+}
+
+.sendButton {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: var(--kb-primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--kb-radius-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 18px;
+  transition: background var(--kb-transition-fast);
+}
+
+.sendButton:hover:not(:disabled) {
+  background: var(--kb-primary-hover);
+}
+
+.sendButton:active:not(:disabled) {
+  background: var(--kb-primary-active);
+}
+
+.sendButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--kb-text-placeholder);
+  padding: 0 var(--kb-spacing-sm);
+}
+

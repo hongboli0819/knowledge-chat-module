@@ -1,0 +1,86 @@
+.historyItem {
+  padding: var(--kb-spacing-md);
+  background: transparent;
+  border: none;
+  border-radius: var(--kb-radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--kb-transition-fast);
+  display: flex;
+  align-items: center;
+  gap: var(--kb-spacing-sm);
+  position: relative;
+}
+
+.historyItem:hover {
+  background: var(--kb-sidebar-item-hover);
+}
+
+.historyItem.active {
+  background: var(--kb-sidebar-item-active);
+}
+
+.historyItem .icon {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.historyItem .content {
+  flex: 1;
+  min-width: 0;
+  opacity: 1;
+  transition: opacity var(--kb-transition-fast);
+}
+
+.collapsed .historyItem .content {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+.historyItem .title {
+  font-size: 14px;
+  color: var(--kb-text-primary);
+  margin: 0 0 2px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.historyItem .preview {
+  font-size: 12px;
+  color: var(--kb-text-secondary);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.historyItem .deleteButton {
+  position: absolute;
+  right: var(--kb-spacing-sm);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: var(--kb-bg-secondary);
+  border: none;
+  border-radius: var(--kb-radius-sm);
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  color: var(--kb-text-secondary);
+  transition: all var(--kb-transition-fast);
+}
+
+.historyItem:hover .deleteButton {
+  display: flex;
+}
+
+.historyItem .deleteButton:hover {
+  background: #ff4d4f;
+  color: white;
+}
+

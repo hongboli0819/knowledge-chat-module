@@ -1,0 +1,139 @@
+.sidebar {
+  width: var(--kb-sidebar-width);
+  height: 100vh;
+  background: var(--kb-sidebar-bg);
+  border-right: 1px solid var(--kb-border-color);
+  display: flex;
+  flex-direction: column;
+  transition: width var(--kb-transition-normal);
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: var(--kb-sidebar-collapsed-width);
+}
+
+.header {
+  padding: var(--kb-spacing-lg);
+  border-bottom: 1px solid var(--kb-border-color);
+  display: flex;
+  gap: var(--kb-spacing-sm);
+  flex-shrink: 0;
+}
+
+.newChatButton {
+  flex: 1;
+  padding: var(--kb-spacing-md);
+  background: var(--kb-primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--kb-radius-md);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background var(--kb-transition-fast);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.newChatButton:hover {
+  background: var(--kb-primary-hover);
+}
+
+.newChatButton:active {
+  background: var(--kb-primary-active);
+}
+
+.collapsed .newChatButton {
+  padding: var(--kb-spacing-md) var(--kb-spacing-sm);
+  font-size: 18px;
+}
+
+.collapseButton {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: var(--kb-bg-secondary);
+  border: 1px solid var(--kb-border-color);
+  border-radius: var(--kb-radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--kb-transition-fast);
+  flex-shrink: 0;
+}
+
+.collapseButton:hover {
+  background: var(--kb-bg-hover);
+}
+
+.navigation {
+  padding: var(--kb-spacing-md);
+  border-bottom: 1px solid var(--kb-border-color);
+  flex-shrink: 0;
+}
+
+.assetButton {
+  width: 100%;
+  padding: var(--kb-spacing-md);
+  background: var(--kb-bg-secondary);
+  border: 1px solid var(--kb-border-color);
+  border-radius: var(--kb-radius-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--kb-spacing-sm);
+  font-size: 14px;
+  color: var(--kb-text-primary);
+  transition: background var(--kb-transition-fast);
+}
+
+.assetButton:hover {
+  background: var(--kb-sidebar-item-hover);
+}
+
+.collapsed .assetButton {
+  justify-content: center;
+}
+
+.assetButton .text {
+  opacity: 1;
+  transition: opacity var(--kb-transition-fast);
+}
+
+.collapsed .assetButton .text {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+.historySection {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--kb-spacing-sm);
+}
+
+.historyTitle {
+  padding: var(--kb-spacing-md);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--kb-text-secondary);
+  text-transform: uppercase;
+  opacity: 1;
+  transition: opacity var(--kb-transition-fast);
+}
+
+.collapsed .historyTitle {
+  opacity: 0;
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-xs);
+}
+

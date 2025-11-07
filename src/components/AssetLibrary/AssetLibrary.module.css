@@ -1,0 +1,58 @@
+.assetLibrary {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--kb-bg-primary);
+}
+
+.header {
+  padding: var(--kb-spacing-lg);
+  border-bottom: 1px solid var(--kb-border-color);
+  display: flex;
+  align-items: center;
+  gap: var(--kb-spacing-md);
+  flex-shrink: 0;
+}
+
+.backButton {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: var(--kb-bg-secondary);
+  border: 1px solid var(--kb-border-color);
+  border-radius: var(--kb-radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--kb-transition-fast);
+}
+
+.backButton:hover {
+  background: var(--kb-bg-hover);
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--kb-text-primary);
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--kb-spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-xl);
+}
+
+.uploadSection {
+  flex-shrink: 0;
+}
+
+.assetList {
+  flex: 1;
+}
+

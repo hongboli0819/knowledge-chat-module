@@ -1,0 +1,61 @@
+.chatArea {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--kb-bg-primary);
+}
+
+.header {
+  padding: var(--kb-spacing-lg);
+  border-bottom: 1px solid var(--kb-border-color);
+  background: var(--kb-bg-primary);
+  flex-shrink: 0;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--kb-text-primary);
+}
+
+.emptyState {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--kb-text-secondary);
+  gap: var(--kb-spacing-lg);
+}
+
+.emptyState .icon {
+  font-size: 64px;
+  opacity: 0.3;
+}
+
+.emptyState .text {
+  font-size: 16px;
+}
+
+.emptyState .hint {
+  font-size: 14px;
+  color: var(--kb-text-placeholder);
+}
+
+.messageList {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--kb-spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-lg);
+}
+
+.inputArea {
+  border-top: 1px solid var(--kb-border-color);
+  padding: var(--kb-spacing-lg);
+  background: var(--kb-bg-primary);
+  flex-shrink: 0;
+}
+

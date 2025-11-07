@@ -1,0 +1,113 @@
+.uploader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-md);
+}
+
+.dropZone {
+  border: 2px dashed var(--kb-border-color);
+  border-radius: var(--kb-radius-lg);
+  padding: var(--kb-spacing-xl);
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--kb-transition-fast);
+  background: var(--kb-bg-secondary);
+}
+
+.dropZone:hover,
+.dropZone.dragOver {
+  border-color: var(--kb-primary-color);
+  background: var(--kb-bg-active);
+}
+
+.dropZone .icon {
+  font-size: 48px;
+  color: var(--kb-primary-color);
+  margin-bottom: var(--kb-spacing-md);
+}
+
+.dropZone .title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--kb-text-primary);
+  margin-bottom: var(--kb-spacing-sm);
+}
+
+.dropZone .hint {
+  font-size: 14px;
+  color: var(--kb-text-secondary);
+}
+
+.fileInput {
+  display: none;
+}
+
+.progressList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-sm);
+}
+
+.progressItem {
+  padding: var(--kb-spacing-md);
+  background: var(--kb-bg-secondary);
+  border-radius: var(--kb-radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--kb-spacing-sm);
+}
+
+.progressHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--kb-spacing-sm);
+}
+
+.progressHeader .fileName {
+  flex: 1;
+  font-size: 14px;
+  color: var(--kb-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progressHeader .status {
+  font-size: 12px;
+  color: var(--kb-text-secondary);
+}
+
+.progressHeader .status.success {
+  color: #52c41a;
+}
+
+.progressHeader .status.error {
+  color: #ff4d4f;
+}
+
+.progressBar {
+  height: 4px;
+  background: var(--kb-border-color-light);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressBar .fill {
+  height: 100%;
+  background: var(--kb-primary-color);
+  transition: width var(--kb-transition-fast);
+}
+
+.progressBar .fill.success {
+  background: #52c41a;
+}
+
+.progressBar .fill.error {
+  background: #ff4d4f;
+}
+
+.errorMessage {
+  font-size: 12px;
+  color: #ff4d4f;
+}
+
